@@ -1,0 +1,16 @@
+Library/
+Temp/
+Logs/
+UserSettings/
+Builds/
+Build/
+obj/
+.vs/
+.utmp/
+.codex-attachments/
+*.keystore
+*.jks
+*.apk
+*.aab
+*.pfx
+.env*

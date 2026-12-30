@@ -1,0 +1,7 @@
+{
+  "name": "ProjectTest.Menu.Editor",
+  "rootNamespace": "ProjectTest.Menu.Editor",
+  "references": ["ProjectTest.Menu", "ProjectTest.Mobile"],
+  "includePlatforms": ["Editor"],
+  "autoReferenced": true
+}

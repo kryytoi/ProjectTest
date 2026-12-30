@@ -1,0 +1,7 @@
+{
+  "name": "ProjectTest.World.Editor",
+  "rootNamespace": "ProjectTest.World.Editor",
+  "references": ["ProjectTest.Mobile", "Unity.RenderPipelines.Universal.Runtime"],
+  "includePlatforms": ["Editor"],
+  "autoReferenced": true
+}

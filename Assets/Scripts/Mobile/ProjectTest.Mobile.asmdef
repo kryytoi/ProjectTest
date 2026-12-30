@@ -1,0 +1,6 @@
+{
+    "name": "ProjectTest.Mobile",
+    "rootNamespace": "ProjectTest.Mobile",
+    "references": ["UnityEngine.UI", "Unity.InputSystem"],
+    "autoReferenced": true
+}

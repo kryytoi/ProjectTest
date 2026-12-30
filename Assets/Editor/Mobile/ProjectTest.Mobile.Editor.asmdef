@@ -1,0 +1,7 @@
+{
+    "name": "ProjectTest.Mobile.Editor",
+    "rootNamespace": "ProjectTest.Mobile.Editor",
+    "references": ["ProjectTest.Mobile", "UnityEngine.UI", "Unity.InputSystem"],
+    "includePlatforms": ["Editor"],
+    "autoReferenced": true
+}

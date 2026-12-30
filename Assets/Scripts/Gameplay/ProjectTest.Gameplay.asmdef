@@ -1,0 +1,6 @@
+{
+  "name": "ProjectTest.Gameplay",
+  "rootNamespace": "ProjectTest.Gameplay",
+  "references": ["ProjectTest.Mobile", "ProjectTest.Menu", "UnityEngine.UI", "Unity.InputSystem"],
+  "autoReferenced": true
+}

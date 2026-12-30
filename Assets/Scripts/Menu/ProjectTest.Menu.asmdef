@@ -1,0 +1,7 @@
+{
+  "name": "ProjectTest.Menu",
+  "rootNamespace": "ProjectTest.Menu",
+  "references": ["ProjectTest.Mobile", "UnityEngine.UI", "Unity.InputSystem", "Unity.RenderPipelines.Universal.Runtime", "Unity.RenderPipelines.Core.Runtime"],
+  "autoReferenced": true
+}
+
